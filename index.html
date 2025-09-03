@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<html lang="km">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Skills Dashboard</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f3f4f6;
+        }
+        .infographic-card {
+            background-color: #fff;
+            border-radius: 1rem;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            padding: 2rem;
+            text-align: center;
+        }
+        .infographic-icon {
+            display: inline-flex;
+            justify-content: center;
+            align-items: center;
+            width: 4rem;
+            height: 4rem;
+            border-radius: 9999px;
+            margin-bottom: 1rem;
+            color: white;
+        }
+    </style>
+</head>
+<body class="p-4 md:p-8">
+
+    <!-- Dashboard Container -->
+    <div class="max-w-7xl mx-auto bg-white rounded-2xl shadow-xl p-6 md:p-10 space-y-8">
+        <!-- Header Section with Logo -->
+        <header class="text-center space-y-2">
+            <div class="flex flex-col items-center justify-center">
+                <h1 class="text-3xl md:text-4xl font-bold text-gray-800">ថ្នាក់រៀនជំនាញឌីជីថល Digital skill learning program</h1>
+                <h2 class="text-xl md:text-2xl font-semibold text-gray-600">ឆ្នាំសិក្សា ២០២៤-២០២៥</h2>
+                <p class="text-sm text-gray-500">(Digital Skills Learning Program Report 2024-2025)</p>
+            </div>
+        </header>
+
+        <!-- Infographic Section -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-6 gap-6">
+            <!-- Metric Card: Target Schools -->
+            <div class="infographic-card bg-blue-50 col-span-1">
+                <div class="infographic-icon bg-blue-500">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                    </svg>
+                </div>
+                <div class="text-gray-800 text-3xl md:text-4xl font-bold">9</div>
+                <div class="text-gray-600 font-medium mt-2">រាជធានី/ខេត្ត</div>
+            </div>
+            <div class="infographic-card bg-green-50 col-span-1">
+                <div class="infographic-icon bg-green-500">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-1 4h1m-1 4h1m-1 4h1m-1 4h1" />
+                    </svg>
+                </div>
+                <div class="text-gray-800 text-3xl md:text-4xl font-bold">42</div>
+                <div class="text-gray-600 font-medium mt-2">សាលាគោលដៅ</div>
+            </div>
+            <div class="infographic-card bg-purple-50 col-span-1">
+                <div class="infographic-icon bg-purple-500">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z" />
+                    </svg>
+                </div>
+                <div class="text-gray-800 text-3xl md:text-4xl font-bold">11,674</div>
+                <div class="text-gray-600 font-medium mt-2">សិស្សសរុប</div>
+            </div>
+            <div class="infographic-card bg-red-50 col-span-1">
+                <div class="infographic-icon bg-red-500">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                        <path d="M12 14l9-5-9-5-9 5 9 5z" />
+                        <path d="M12 14l6.16-3.422a12.083 12.083 0 01.665 6.479A11.952 11.952 0 0012 20.999a11.952 11.952 0 00-6.824-2.924 12.083 12.083 0 01.665-6.479L12 14z" />
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M12 14l9-5-9-5-9 5 9 5zm0 0l-9 5m9-5v-5" />
+                    </svg>
+                </div>
+                <div class="text-gray-800 text-3xl md:text-4xl font-bold">43</div>
+                <div class="text-gray-600 font-medium mt-2">គ្រូឌីជីថល</div>
+            </div>
+            <div class="infographic-card bg-pink-50 col-span-1">
+                <div class="infographic-icon bg-pink-500">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M13 14h-2m2 4h-2m2 4h-2m4 0h-2M12 21a9 9 0 100-18 9 9 0 000 18z" />
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M12 21a9 9 0 100-18 9 9 0 000 18z" />
+                    </svg>
+                </div>
+                <div class="text-gray-800 text-2xl md:text-3xl font-bold">5,748</div>
+                <div class="text-gray-600 font-medium mt-2">សិស្សស្រី (49.23%)</div>
+            </div>
+            <div class="infographic-card bg-sky-50 col-span-1">
+                <div class="infographic-icon bg-sky-500">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M13 14h-2m2 4h-2m2 4h-2m4 0h-2M12 21a9 9 0 100-18 9 9 0 000 18z" />
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M12 21a9 9 0 100-18 9 9 0 000 18z" />
+                    </svg>
+                </div>
+                <div class="text-gray-800 text-2xl md:text-3xl font-bold">5,926</div>
+                <div class="text-gray-600 font-medium mt-2">សិស្សប្រុស (50.76%)</div>
+            </div>
+        </div>
+
+        <!-- Student Exam Results Summary Section -->
+        <div class="bg-gray-50 p-6 rounded-xl shadow-lg">
+            <h3 class="text-xl font-semibold text-gray-700 mb-4 text-center">លទ្ធផលសិក្សារបស់សិស្សានុសិស្ស</h3>
+            <p class="text-gray-600 text-center mb-4">
+                លទ្ធផលសិក្សារបស់សិស្សានុសិស្សមានការផ្លាស់ប្តូរជាវិជ្ជមាន គួរឱ្យកត់សម្គាល់ប្រៀបធៀបទិន្នន័យពីដើមឆ្នាំសិក្សា
+                (ខែធ្នូ ឆ្នាំ២០២៤) ដល់ចុងឆ្នាំសិក្សា (ខែកក្កដា ឆ្នាំ២០២៥) ។
+            </p>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 text-center">
+                <div class="bg-blue-100 rounded-lg p-4 shadow-md">
+                    <p class="text-sm text-blue-600">ថ្នាក់ទី ៤</p>
+                    <p class="text-2xl font-bold text-blue-800 mt-1">+19.53%</p>
+                    <p class="text-sm text-blue-600">អត្រាប្រឡងជាប់បានកើនឡើង</p>
+                </div>
+                <div class="bg-purple-100 rounded-lg p-4 shadow-md">
+                    <p class="text-sm text-purple-600">ថ្នាក់ទី ៥</p>
+                    <p class="text-2xl font-bold text-purple-800 mt-1">+14.90%</p>
+                    <p class="text-sm text-purple-600">អត្រាប្រឡងជាប់បានកើនឡើង</p>
+                </div>
+                <div class="bg-red-100 rounded-lg p-4 shadow-md">
+                    <p class="text-sm text-red-600">ថ្នាក់ទី ៦</p>
+                    <p class="text-2xl font-bold text-red-800 mt-1">+9.82%</p>
+                    <p class="text-sm text-red-600">អត្រាប្រឡងជាប់បានកើនឡើង</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- School Count by Province -->
+        <div class="bg-gray-50 p-6 rounded-xl shadow-lg">
+            <h3 class="text-xl font-semibold text-gray-700 mb-4 text-center">រាជធានីខេត្ត និងចំនួនសាលាគោលដៅ</h3>
+            <div class="overflow-x-auto">
+                <table class="w-full text-left table-auto border-collapse">
+                    <thead>
+                        <tr class="bg-gray-200">
+                            <th class="p-4 rounded-tl-xl">រាជធានី/ខេត្ត</th>
+                            <th class="p-4">ចំនួនសាលា</th>
+                            <th class="p-4 rounded-tr-xl">ចំនួនបន្ទប់កុំព្យូទ័រ</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="p-4">ភ្នំពេញ (Phnom Penh)</td>
+                            <td class="p-4">2</td>
+                            <td class="p-4">4</td>
+                        </tr>
+                        <tr class="bg-gray-100">
+                            <td class="p-4">កណ្តាល (Kandal)</td>
+                            <td class="p-4">5</td>
+                            <td class="p-4">5</td>
+                        </tr>
+                        <tr>
+                            <td class="p-4">ព្រៃវែង (Prey Veng)</td>
+                            <td class="p-4">4</td>
+                            <td class="p-4">4</td>
+                        </tr>
+                        <tr class="bg-gray-100">
+                            <td class="p-4">តាកែវ (Takeo)</td>
+                            <td class="p-4">7</td>
+                            <td class="p-4">7</td>
+                        </tr>
+                        <tr>
+                            <td class="p-4">កំពង់ស្ពឺ (Kampong Speu)</td>
+                            <td class="p-4">5</td>
+                            <td class="p-4">5</td>
+                        </tr>
+                        <tr class="bg-gray-100">
+                            <td class="p-4">កំពង់ចាម (Kampong Cham)</td>
+                            <td class="p-4">5</td>
+                            <td class="p-4">5</td>
+                        </tr>
+                        <tr>
+                            <td class="p-4">កំពង់ឆ្នាំង (Kampong Chhnang)</td>
+                            <td class="p-4">5</td>
+                            <td class="p-4">5</td>
+                        </tr>
+                        <tr class="bg-gray-100">
+                            <td class="p-4">សៀមរាប (Siem Reap)</td>
+                            <td class="p-4">5</td>
+                            <td class="p-4">5</td>
+                        </tr>
+                        <tr>
+                            <td class="p-4">កោះកុង (Koh Kong)</td>
+                            <td class="p-4">4</td>
+                            <td class="p-4">4</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <!-- Teacher Breakdown Section -->
+        <div class="bg-gray-50 p-6 rounded-xl shadow-lg">
+            <h3 class="text-xl font-semibold text-gray-700 mb-4 text-center">ទិន្នន័យគ្រូឌីជីថល</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div>
+                    <h4 class="font-bold text-gray-800 text-center mb-4">គ្រូតាមប្រភពជ្រើសរើស</h4>
+                    <canvas id="teacherSourceChart"></canvas>
+                </div>
+                <div>
+                    <h4 class="font-bold text-gray-800 text-center mb-4">គ្រូតាមភេទ</h4>
+                    <canvas id="teacherGenderChart"></canvas>
+                </div>
+            </div>
+            <div class="overflow-x-auto mt-8">
+                <table class="w-full text-left table-auto border-collapse">
+                    <thead>
+                        <tr class="bg-gray-200">
+                            <th class="p-4 rounded-tl-xl">ប្រភព</th>
+                            <th class="p-4">ចំនួនសរុប</th>
+                            <th class="p-4 rounded-tr-xl">ភាគរយ</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="p-4">គ្រូមកពីសាលាគោលដៅ</td>
+                            <td class="p-4">19</td>
+                            <td class="p-4">44.18%</td>
+                        </tr>
+                        <tr class="bg-gray-100">
+                            <td class="p-4">គ្រូកិច្ចសន្យា</td>
+                            <td class="p-4">24</td>
+                            <td class="p-4">55.82%</td>
+                        </tr>
+                    </tbody>
+                </table>
+                <table class="w-full text-left table-auto border-collapse mt-6">
+                    <thead>
+                        <tr class="bg-gray-200">
+                            <th class="p-4 rounded-tl-xl">ភេទ</th>
+                            <th class="p-4">ចំនួនសរុប</th>
+                            <th class="p-4 rounded-tr-xl">ភាគរយ</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="p-4">ប្រុស</td>
+                            <td class="p-4">28</td>
+                            <td class="p-4">65.12%</td>
+                        </tr>
+                        <tr class="bg-gray-100">
+                            <td class="p-4">ស្រី</td>
+                            <td class="p-4">15</td>
+                            <td class="p-4">34.88%</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <!-- Charts Section -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+            <!-- Student Exam Results Chart -->
+            <div class="bg-gray-50 p-6 rounded-xl shadow-lg">
+                <h3 class="text-xl font-semibold text-gray-700 mb-4 text-center">លទ្ធផលប្រឡងប្រចាំខែ</h3>
+                <canvas id="monthlyExamChart"></canvas>
+            </div>
+            <!-- Teacher Evaluation Chart -->
+            <div class="bg-gray-50 p-6 rounded-xl shadow-lg">
+                <h3 class="text-xl font-semibold text-gray-700 mb-4 text-center">លទ្ធផលវាយតម្លៃការបង្រៀនរបស់គ្រូឌីជីថលសរុប</h3>
+                <canvas id="teacherEvaluationChart"></canvas>
+            </div>
+        </div>
+
+        <!-- Student Count by Province Chart -->
+        <div class="bg-gray-50 p-6 rounded-xl shadow-lg">
+            <h3 class="text-xl font-semibold text-gray-700 mb-4 text-center">ចំនួនសិស្សចូលរួមក្នុងកម្មវិធីថ្នាក់រៀនជំនាញឌីជីថលនៅក្នុងរាជធានីខេត្តទាំង៩</h3>
+            <canvas id="provinceStudentChart"></canvas>
+        </div>
+
+        <!-- Curriculum Completion & Student Pass Rate Chart -->
+        <div class="bg-gray-50 p-6 rounded-xl shadow-lg">
+            <h3 class="text-xl font-semibold text-gray-700 mb-4 text-center">លទ្ធផលនៃការអនុវត្តកម្មវិធីសិក្សា និងភាគរយសិស្សប្រឡងជាប់</h3>
+                <canvas id="curriculumCompletionChart"></canvas>
+            </div>
+        </div>
+
+        <!-- Core Subjects & Challenges Section -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+            <!-- Core Subjects Section -->
+            <div class="bg-gray-50 p-6 rounded-xl shadow-lg">
+                <h3 class="text-xl font-semibold text-gray-700 mb-4 text-center">មុខវិជ្ជាស្នូល</h3>
+                <div class="space-y-4">
+                    <!-- Grade 4 -->
+                    <div class="bg-white rounded-lg p-4 shadow-md">
+                        <h4 class="font-bold text-gray-800">ថ្នាក់ទី ៤</h4>
+                        <ul class="list-disc list-inside mt-2 text-gray-600">
+                            <li>ភាសាអង់គ្លេសសម្រាប់បំណិនបច្ចេកវិទ្យា</li>
+                            <li>បំណិនកុំព្យូទ័រមូលដ្ឋាន និងការប្រើប្រាស់ក្តារចុច</li>
+                            <li>មូលដ្ឋានគ្រឹះ និងសញ្ញាណនៃការសរសេរកូដ កម្រិតដំបូង</li>
+                        </ul>
+                    </div>
+                    <!-- Grade 5 -->
+                    <div class="bg-white rounded-lg p-4 shadow-md">
+                        <h4 class="font-bold text-gray-800">ថ្នាក់ទី ៥</h4>
+                        <ul class="list-disc list-inside mt-2 text-gray-600">
+                            <li>ភាសាអង់គ្លេសសម្រាប់បំណិនបច្ចេកវិទ្យា</li>
+                            <li>បំណិនកុំព្យូទ័រមូលដ្ឋាន និងការប្រើប្រាស់ក្តារចុច</li>
+                            <li>ពលរដ្ឋឌីជីថល និងទំនួលខុសត្រូវលើអ៊ីនធឺណិត</li>
+                            <li>មូលដ្ឋានគ្រឹះ និងសញ្ញាណនៃការសរសេរកូដ កម្រិតមធ្យម</li>
+                        </ul>
+                    </div>
+                    <!-- Grade 6 -->
+                    <div class="bg-white rounded-lg p-4 shadow-md">
+                        <h4 class="font-bold text-gray-800">ថ្នាក់ទី ៦</h4>
+                        <ul class="list-disc list-inside mt-2 text-gray-600">
+                            <li>ភាសាអង់គ្លេសសម្រាប់បំណិនបច្ចេកវិទ្យា</li>
+                            <li>បំណិនកុំព្យូទ័រមូលដ្ឋាន និងការប្រើប្រាស់ក្តារចុច</li>
+                            <li>ពលរដ្ឋឌីជីថល និងទំនួលខុសត្រូវលើអ៊ីនធឺណិត</li>
+                            <li>មូលដ្ឋានគ្រឹះ និងសញ្ញាណនៃការសរសេរកូដ កម្រិតខ្ពស់</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Challenges Section -->
+            <div class="bg-gray-50 p-6 rounded-xl shadow-lg">
+                <h3 class="text-xl font-semibold text-gray-700 mb-4 text-center">បញ្ហាប្រឈមក្នុងការអនុវត្តកម្មវិធី</h3>
+                <ul class="space-y-3 text-gray-600 list-disc list-inside">
+                    <li>សិស្សខ្សោយមូលដ្ឋានគ្រឹះនៃការអាន និងការសរសេរ។</li>
+                    <li>សមត្ថភាពគ្រូមានកម្រិតក្នុងការគ្រប់គ្រងពេលវេលាប្រកបដោយប្រសិទ្ធភាព។</li>
+                    <li>អ៊ីនធឺណិត និងអគ្គិសនីរអាក់រអួល។</li>
+                    <li>អវត្តមានសិស្សញឹកញាប់ដោយសារអាណាព្យាបាលមិនទាន់យល់ពីសារៈសំខាន់នៃមុខវិជ្ជា។</li>
+                    <li>បញ្ហាជម្លោះព្រំដែននៅខេត្តកោះកុងនាំឱ្យសិស្សមិនមករៀន។</li>
+                    <li>ការផ្លាស់ប្តូរគ្រូឌីជីថលទទួលបន្ទុកថ្នាក់។</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Student Count by Grade Section -->
+        <div class="bg-gray-50 p-6 rounded-xl shadow-lg">
+            <h3 class="text-xl font-semibold text-gray-700 mb-4 text-center">ចំនួនសិស្សតាមកម្រិតថ្នាក់</h3>
+            <div class="overflow-x-auto">
+                <table class="w-full text-left table-auto border-collapse">
+                    <thead>
+                        <tr class="bg-gray-200">
+                            <th class="p-4 rounded-tl-xl">កម្រិតថ្នាក់</th>
+                            <th class="p-4">សិស្សប្រុស</th>
+                            <th class="p-4">សិស្សស្រី</th>
+                            <th class="p-4 rounded-tr-xl">សរុប</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="p-4">ថ្នាក់ទី ៤</td>
+                            <td class="p-4">2,208</td>
+                            <td class="p-4">2,148</td>
+                            <td class="p-4">4,356</td>
+                        </tr>
+                        <tr class="bg-gray-100">
+                            <td class="p-4">ថ្នាក់ទី ៥</td>
+                            <td class="p-4">1,962</td>
+                            <td class="p-4">1,864</td>
+                            <td class="p-4">3,826</td>
+                        </tr>
+                        <tr>
+                            <td class="p-4">ថ្នាក់ទី ៦</td>
+                            <td class="p-4">1,756</td>
+                            <td class="p-4">1,736</td>
+                            <td class="p-4">3,492</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- JavaScript for Charts -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            // Data from the PDF for the monthly exam results
+            const monthlyExamData = {
+                labels: ['ធ្នូ-២០២៤', 'មករា-២០២៥', 'កុម្ភៈ-២០២៥', 'មីនា-២០២៥', 'ឧសភា-២០២៥', 'មិថុនា-២០២៥', 'កក្កដា-២០២៥'],
+                datasets: [
+                    {
+                        label: 'ថ្នាក់ទី ៤ (Grade 4)',
+                        data: [57.05, 74.35, 71.85, 74.00, 76.58, 76.28, 78.05],
+                        borderColor: 'rgb(59, 130, 246)',
+                        backgroundColor: 'rgba(59, 130, 246, 0.2)',
+                        tension: 0.4,
+                        fill: false
+                    },
+                    {
+                        label: 'ថ្នាក់ទី ៥ (Grade 5)',
+                        data: [63.39, 70.49, 74.91, 73.49, 74.95, 78.29, 78.48],
+                        borderColor: 'rgb(168, 85, 247)',
+                        backgroundColor: 'rgba(168, 85, 247, 0.2)',
+                        tension: 0.4,
+                        fill: false
+                    },
+                    {
+                        label: 'ថ្នាក់ទី ៦ (Grade 6)',
+                        data: [60, 74.9, 76.73, 78.29, 79.90, 78.56, 79.39],
+                        borderColor: 'rgb(244, 63, 94)',
+                        backgroundColor: 'rgba(244, 63, 94, 0.2)',
+                        tension: 0.4,
+                        fill: false
+                    }
+                ]
+            };
+
+            // Data from the PDF for the teacher evaluation
+            const teacherEvaluationData = {
+                labels: ['ខ្សោយ (Weak)', 'មធ្យម (Medium)', 'ល្អ (Good)', 'ល្អប្រសើរ (Excellent)'],
+                datasets: [
+                    {
+                        label: 'ការចុះសង្កេតលើកទី១ (1st Observation)',
+                        data: [12, 12, 11, 7],
+                        backgroundColor: 'rgba(59, 130, 246, 0.7)',
+                        borderColor: 'rgb(59, 130, 246)',
+                        borderWidth: 1
+                    },
+                    {
+                        label: 'ការចុះសង្កេតលើកទី២ (2nd Observation)',
+                        data: [10, 11, 12, 10],
+                        backgroundColor: 'rgba(168, 85, 247, 0.7)',
+                        borderColor: 'rgb(168, 85, 247)',
+                        borderWidth: 1
+                    }
+                ]
+            };
+            
+            // Data for teacher source and gender charts
+            const teacherSourceData = {
+                labels: ['គ្រូមកពីសាលាគោលដៅ (19)', 'គ្រូកិច្ចសន្យា (24)'],
+                datasets: [{
+                    data: [19, 24],
+                    backgroundColor: ['#6366f1', '#f87171'],
+                }]
+            };
+
+            const teacherGenderData = {
+                labels: ['ប្រុស (28)', 'ស្រី (15)'],
+                datasets: [{
+                    data: [28, 15],
+                    backgroundColor: ['#3b82f6', '#ec4899'],
+                }]
+            };
+
+            // Data from the PDF for student count by province
+            const provinceStudentData = {
+                labels: ['ភ្នំពេញ', 'កណ្តាល', 'ព្រៃវែង', 'តាកែវ', 'កំពង់ស្ពឺ', 'កំពង់ឆ្នាំង', 'កំពង់ចាម', 'កោះកុង', 'សៀមរាប'],
+                datasets: [
+                    {
+                        label: 'សិស្សប្រុស (Male)',
+                        data: [1038, 563, 411, 729, 390, 503, 999, 563, 730], // Calculated from total and female counts in PDF
+                        backgroundColor: 'rgba(59, 130, 246, 0.7)',
+                    },
+                    {
+                        label: 'សិស្សស្រី (Female)',
+                        data: [1129, 479, 358, 776, 334, 525, 899, 525, 723],
+                        backgroundColor: 'rgba(244, 63, 94, 0.7)',
+                    }
+                ]
+            };
+
+            // Data from the PDF for curriculum completion and student pass rate
+            const curriculumCompletionData = {
+                labels: ['ថ្នាក់ទី ៤ (Grade 4)', 'ថ្នាក់ទី ៥ (Grade 5)', 'ថ្នាក់ទី ៦ (Grade 6)'],
+                datasets: [
+                    {
+                        label: 'សម្រេចនូវការអនុវត្តតាមផែនការ (%)',
+                        data: [76.1, 71.5, 85.7],
+                        backgroundColor: 'rgba(244, 63, 94, 0.7)',
+                        borderColor: 'rgb(244, 63, 94)',
+                        borderWidth: 1
+                    },
+                    {
+                        label: 'ភាគរយសិស្សប្រឡងជាប់ (%)',
+                        data: [78.05, 78.48, 79.39],
+                        backgroundColor: 'rgba(59, 130, 246, 0.7)',
+                        borderColor: 'rgb(59, 130, 246)',
+                        borderWidth: 1
+                    }
+                ]
+            };
+
+            // Chart configurations
+            const monthlyExamConfig = {
+                type: 'line',
+                data: monthlyExamData,
+                options: {
+                    responsive: true,
+                    plugins: {
+                        legend: { position: 'top' },
+                    },
+                    scales: {
+                        y: {
+                            beginAtZero: false,
+                            min: 50,
+                            max: 90,
+                            ticks: {
+                                callback: function(value) {
+                                    return value + '%';
+                                }
+                            }
+                        }
+                    }
+                }
+            };
+
+            const teacherEvaluationConfig = {
+                type: 'bar',
+                data: teacherEvaluationData,
+                options: {
+                    responsive: true,
+                    plugins: {
+                        legend: { position: 'top' },
+                    },
+                    scales: {
+                        y: {
+                            beginAtZero: true,
+                        }
+                    }
+                }
+            };
+            
+            const teacherSourceConfig = {
+                type: 'pie',
+                data: teacherSourceData,
+                options: {
+                    responsive: true,
+                    plugins: {
+                        legend: { position: 'right' },
+                    }
+                }
+            };
+
+            const teacherGenderConfig = {
+                type: 'pie',
+                data: teacherGenderData,
+                options: {
+                    responsive: true,
+                    plugins: {
+                        legend: { position: 'right' },
+                    }
+                }
+            };
+
+            const provinceStudentConfig = {
+                type: 'bar',
+                data: provinceStudentData,
+                options: {
+                    responsive: true,
+                    plugins: {
+                        legend: { position: 'top' },
+                    },
+                    scales: {
+                        x: {
+                            stacked: true,
+                        },
+                        y: {
+                            stacked: true,
+                            beginAtZero: true,
+                        }
+                    }
+                }
+            };
+            
+            const curriculumCompletionConfig = {
+                type: 'bar',
+                data: curriculumCompletionData,
+                options: {
+                    responsive: true,
+                    plugins: {
+                        legend: { position: 'top' },
+                    },
+                    scales: {
+                        y: {
+                            beginAtZero: false,
+                            min: 60,
+                            max: 100,
+                            ticks: {
+                                callback: function(value) {
+                                    return value + '%';
+                                }
+                            }
+                        }
+                    }
+                }
+            };
+
+            // Render the charts
+            new Chart(document.getElementById('monthlyExamChart'), monthlyExamConfig);
+            new Chart(document.getElementById('teacherEvaluationChart'), teacherEvaluationConfig);
+            new Chart(document.getElementById('teacherSourceChart'), teacherSourceConfig);
+            new Chart(document.getElementById('teacherGenderChart'), teacherGenderConfig);
+            new Chart(document.getElementById('provinceStudentChart'), provinceStudentConfig);
+            new Chart(document.getElementById('curriculumCompletionChart'), curriculumCompletionConfig);
+        });
+    </script>
+</body>
+</html>
